@@ -1,0 +1,67 @@
+
+.corporate-main {
+  --main-navy: #0b1730;
+  --main-panel: #132543;
+  --main-line: #304665;
+  --main-copy: #c6d3e6;
+  --main-link: #93c5fd;
+  background: var(--main-navy);
+  color: #f5f8ff;
+}
+.corporate-main .home-section.bg-white,
+.corporate-main .home-section.bg-mist { background:#101f3b; }
+.corporate-main :is(.home-section,.technology-sections > section) { border-bottom: 1px solid #263956; }
+.corporate-main .home-section + .home-section:nth-of-type(even),
+.corporate-main .technology-sections > section:nth-child(odd) { background:var(--main-navy); }
+.corporate-main :is(.surface-card,.industry-card,.project-card,.enquiry-panel,.process-step,.project-process-step,.project-empty,.industry-faq-list details) {
+  background:var(--main-panel);
+  border-color:var(--main-line);
+  color:inherit;
+}
+.corporate-main :is(.text-muted,.home-heading > p,.home-card p,.industry-tile-copy p,.industry-tile-copy dd,.project-card p,.process-step p,.industry-faq-list details p) {
+  color:var(--main-copy);
+}
+.corporate-main :is(.home-text-link,.project-category,.industry-tag,.project-label,.enquiry-contact-card address a,.home-icon,.process-number) { color:var(--main-link); }
+.corporate-main :is(.home-icon,.project-label) { background:#1c365c; }
+.corporate-main :is(.project-filter-list button,.project-tag-list li) { color:var(--main-copy); border-color:var(--main-line); }
+.corporate-main .project-filter-list button[aria-pressed="true"] { color:white; }
+.corporate-main .home-cta { background:radial-gradient(ellipse at right top,#203f6d,transparent 70%),#101f3b; }
+.corporate-main section[id] { scroll-margin-top:5.75rem; }
+.corporate-main .enquiry-panel :is(input:not([type="checkbox"]), textarea, select) {
+  background:#0c1930;
+  border-color:#527094;
+  color:#f5f8ff;
+}
+.corporate-main .enquiry-panel :is(input, textarea)::placeholder { color:#aebed5; }
+.corporate-main .enquiry-panel :is(label,legend) { color:#eaf1ff; }
+.corporate-main .enquiry-panel :is(.text-royal, a:not(.button)) { color:var(--main-link); }
+.corporate-main .home-four-grid { grid-template-columns:minmax(0,1fr); }
+@media (min-width:40rem) { .corporate-main .home-four-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (min-width:64rem) { .corporate-main .home-four-grid { grid-template-columns:repeat(4,minmax(0,1fr)); } }
+
+
+.corporate-main .technology-sections > section:nth-child(even) { background:#101f3b; }
+@media (min-width:64rem) {
+  .corporate-main .industry-card-featured > article { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.25fr); }
+  .corporate-main .industry-card-featured .industry-tile-image { height:100%; min-height:17rem; aspect-ratio:auto; }
+}
+
+.corporate-main :is(.about-milestone,.project-controls,.industry-faq-list,.enquiry-file) {
+  background:var(--main-panel);
+  border-color:var(--main-line);
+}
+.corporate-main :is(.about-milestone time,.about-status,.project-filter-list button:hover,.industry-faq-list summary svg,.enquiry-label > span:not(.enquiry-optional)) {
+  color:var(--main-link);
+}
+.corporate-main :is(.project-control-label,.project-search-field input,.industry-tile-copy dt,.industry-example-details dt) { color:#f5f8ff; }
+.corporate-main :is(.project-search-field,.project-search-field input::placeholder,.project-results-toolbar,.about-milestone > p:last-child,
+  .project-feature-list,.enquiry-optional,.enquiry-help,.enquiry-file-selection) { color:var(--main-copy); }
+.corporate-main :is(.project-tags li,.industry-faq-list summary:hover) { background:#1c365c; }
+.corporate-main .project-tags li { color:var(--main-copy); border-color:var(--main-line); }
+.corporate-main .enquiry-field-error { color:#fecaca; }
+.corporate-main .enquiry-form :is(input,select,textarea)[aria-invalid="true"] { border-color:#f87171; }
+
+.corporate-main :is(#industry-use-cases,#data-analytics,#web-applications,#business-automation) {
+  display:block;
+  scroll-margin-top:5.75rem;
+}
